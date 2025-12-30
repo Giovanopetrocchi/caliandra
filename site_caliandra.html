@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Caliandra | Serviços de Membros</title>
+  <style>
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background-color: #f5f7fa;
+      margin: 0;
+      padding: 0;
+      color: #333;
+    }
+    header {
+      background: #2f5d50;
+      color: #fff;
+      padding: 24px;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 32px;
+    }
+    header p {
+      margin-top: 8px;
+      font-size: 16px;
+      opacity: 0.9;
+    }
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 32px 16px;
+    }
+    .members {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 24px;
+    }
+    .card {
+      background: #fff;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .card h2 {
+      margin-top: 0;
+      font-size: 22px;
+      color: #2f5d50;
+    }
+    .service {
+      font-weight: bold;
+      margin-bottom: 8px;
+    }
+    .description {
+      font-size: 14px;
+      margin-bottom: 16px;
+      line-height: 1.5;
+    }
+    .pitch {
+      background: #eef4f2;
+      border-left: 4px solid #2f5d50;
+      padding: 12px;
+      font-size: 14px;
+      margin-bottom: 16px;
+    }
+    .links a {
+      display: inline-block;
+      margin-right: 12px;
+      margin-bottom: 8px;
+      text-decoration: none;
+      color: #2f5d50;
+      font-weight: bold;
+    }
+    .links a:hover {
+      text-decoration: underline;
+    }
+    footer {
+      background: #2f5d50;
+      color: #fff;
+      text-align: center;
+      padding: 16px;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Caliandra</h1>
+    <p>Conectando serviços, talentos e oportunidades</p>
+  </header>
+
+  <main class="container">
+    <section class="members">
+
+      <!-- CARD DE MEMBRO -->
+      <div class="card">
+        <div>
+          <h2>Nome do Membro</h2>
+          <div class="service">Serviço oferecido</div>
+          <div class="description">
+            Descrição completa do serviço prestado pelo membro, incluindo diferenciais, público-alvo e forma de atuação.
+          </div>
+          <div class="pitch">
+            Pitch de vendas do membro (até 200 caracteres). Texto personalizável semanalmente.
+          </div>
+        </div>
+        <div class="links">
+          <a href="https://www.site-do-membro.com" target="_blank">Site</a>
+          <a href="https://wa.me/5599999999999" target="_blank">WhatsApp</a>
+        </div>
+      </div>
+      <!-- FIM CARD -->
+
+      <!-- EXEMPLO DE OUTRO MEMBRO -->
+      <div class="card">
+        <div>
+          <h2>Outro Membro</h2>
+          <div class="service">Consultoria Empresarial</div>
+          <div class="description">
+            Atuação focada em estratégia, crescimento sustentável e melhoria de processos para empresas de médio e grande porte.
+          </div>
+          <div class="pitch">
+            Transformamos desafios em resultados reais por meio de estratégias claras e execução eficiente.
+          </div>
+        </div>
+        <div class="links">
+          <a href="https://www.exemplo.com" target="_blank">Site</a>
+          <a href="https://wa.me/5588888888888" target="_blank">WhatsApp</a>
+        </div>
+      </div>
+
+    </section>
+  </main>
+
+  <footer>
+    © 2025 Caliandra — Plataforma de Serviços dos Membros
+  </footer>
+</body>
+</html>
